@@ -1,0 +1,16 @@
+{
+  "name": "agent-workflow-skills",
+  "owner": {
+    "name": "Agent Workflow Skills contributors"
+  },
+  "plugins": [
+    {
+      "name": "123",
+      "source": "./plugins/123"
+    },
+    {
+      "name": "aipm",
+      "source": "./plugins/aipm"
+    }
+  ]
+}

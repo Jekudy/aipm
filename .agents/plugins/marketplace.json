@@ -1,0 +1,32 @@
+{
+  "name": "agent-workflow-skills",
+  "interface": {
+    "displayName": "Agent Workflow Skills"
+  },
+  "plugins": [
+    {
+      "name": "123",
+      "source": {
+        "source": "local",
+        "path": "./plugins/123"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "aipm",
+      "source": {
+        "source": "local",
+        "path": "./plugins/aipm"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
